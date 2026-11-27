@@ -1,0 +1,62 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-display: 'Anton', 'Oswald', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --color-cream: #F7F5F0;
+    --color-espresso: #16120E;
+    --color-espresso-card: #221C17;
+    --color-roasted: #181411;
+    --color-milk: #FAF8F5;
+    --color-turmeric: #F5C736;
+    --color-dusk-peach: #FDECE2;
+    --color-dusk-pink: #F7D9E6;
+    --color-dusk-sky: #D9EEFA;
+    --color-lime-note: #E8F59C;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        background-color: #F7F5F0;
+        color: #181411;
+        font-family: var(--font-sans);
+    }
+
+    ::selection {
+        background-color: #F5C736;
+        color: #181411;
+    }
+}
+
+.font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+    line-height: 0.96;
+}
+
+.bg-dusk-pastel {
+    background: linear-gradient(180deg, #FDECE2 0%, #F7D9E6 55%, #D9EEFA 100%);
+}
+
+.bg-closing-pastel {
+    background: linear-gradient(180deg, #F7F5F0 0%, #F7D9E6 50%, #D9EEFA 100%);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+[x-cloak] {
+    display: none !important;
+}
